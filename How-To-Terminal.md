@@ -8,22 +8,22 @@ OPEN THE TERMINAL:
 
 WOAH WHERE ARE WE?
 
-        This is the command line.
-        We can use the command line to tell the computer to do things,
-        and we can use it to browse our file system.
-        This is your home directory (a director is a folder), some
-        of our favorite folders are stored here:
+This is the command line.
+We can use the command line to tell the computer to do things,
+and we can use it to browse our file system.
+This is your home directory (a director is a folder), some
+of our favorite folders are stored here:
 
-                Documents
-                Downloads
-                Movies
-                Music
-                Pictures (etc.)
+        Documents
+        Downloads
+        Movies
+        Music
+        Pictures (etc.)
 
-        The home directory is where your finder usually starts
-        when you open a new finder window. You can do a few things
-        from the command line to find out more about your current
-        location...keep reading!
+The home directory is where your finder usually starts
+when you open a new finder window. You can do a few things
+from the command line to find out more about your current
+location...keep reading!
 
 COMMANDS
 
