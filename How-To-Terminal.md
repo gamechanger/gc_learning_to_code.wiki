@@ -27,11 +27,11 @@ location...keep reading!
 
 COMMANDS
 
-        ls -- typing these two letters and hitting enter will show you a
-                  list of what folders and files are in your current directory.
-                  Type ls and check what folders and files are in the home
-                  directory. Files have an extension (.jpeg, .txt, .py), directories
-                  (folders) do not.
+    ls -- typing these two letters and hitting enter will show you a
+          list of what folders and files are in your current directory.
+          Type ls and check what folders and files are in the home
+          directory. Files have an extension (.jpeg, .txt, .py), directories
+          (folders) do not.
 
     cd -- this command stands for Change Directory (cd). It allows you to
           go into a directory that is listed when you use ls.
@@ -46,25 +46,25 @@ COMMANDS
 
           Now you are back in the home directory!
 
-    pwd -- just type pwd (print working directory) with nothing after it and
-           you might see:
+   pwd -- just type pwd (print working directory) with nothing after it and
+          you might see:
 
-                        Users/<you name>/Documents              if you are in the Documents Folder or
-                        Users/<your name>                               if you are in the home directory
+                Users/<you name>/Documents              if you are in the Documents Folder or
+                Users/<your name>                       if you are in the home directory
 
-           That is your current location!
-           After each slash is another directory you have cd'd into.
-           Note: sometimes the home directory is denoted with a ~ (tilda) the
-           top level directory in your filesystem is denoted with a / (slash).
+          That is your current location!
+          After each slash is another directory you have cd'd into.
+          Note: sometimes the home directory is denoted with a ~ (tilda) the
+          top level directory in your filesystem is denoted with a / (slash).
 
-    With these three commands you can pretty much navigate your entire computer
-    and see all the files and folders that make up your filesystem.
+With these three commands you can pretty much navigate your entire computer
+and see all the files and folders that make up your filesystem.
 
-    Wanna try something cool? go to your ~/Documents folder (home directory then
-    cd into Documents). Use ls to look at all of your files. Now type the following:
+Wanna try something cool? go to your ~/Documents folder (home directory then
+cd into Documents). Use ls to look at all of your files. Now type the following:
 
-        open <some file in your Documents folder>
+    open <some file in your Documents folder>
 
-    If you did this right you computer will use the default application for that
-    type of file to open the file. If you use open on a directory it will open
-    that folder in the finder.
+If you did this right you computer will use the default application for that
+type of file to open the file. If you use open on a directory it will open
+that folder in the finder.
