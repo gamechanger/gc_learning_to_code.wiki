@@ -4,9 +4,10 @@ OPEN THE TERMINAL:
 
         1.      Command-Space
         2.      Type Terminal
-        3.  Press Enter
+        3.      Press Enter
 
 WOAH WHERE ARE WE?
+
         This is the command line.
         We can use the command line to tell the computer to do things,
         and we can use it to browse our file system.
