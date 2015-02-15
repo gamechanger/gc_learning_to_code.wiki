@@ -46,7 +46,7 @@ COMMANDS
 
           Now you are back in the home directory!
 
-   pwd -- just type pwd (print working directory) with nothing after it and
+    pwd -- just type pwd (print working directory) with nothing after it and
           you might see:
 
                 Users/<you name>/Documents              if you are in the Documents Folder or
